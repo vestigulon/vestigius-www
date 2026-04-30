@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vestigius</title>
+  <meta name="description" content="Vestigius vestigia legit.">
+
+  <meta property="og:title" content="Vestigius">
+  <meta property="og:description" content="Vestigius vestigia legit.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vestigius.app">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Vestigius">
+  <meta name="twitter:description" content="Vestigius vestigia legit.">
+
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text x='16' y='23' font-family='Iowan Old Style, Charter, Cambria, Georgia, serif' font-size='22' font-weight='600' text-anchor='middle' fill='%23161818'>V</text></svg>">
+
+  <style>
+    :root {
+      --bg: #fbfaf6;
+      --fg: #16181a;
+      --muted: #6b6c6e;
+      --accent: #1d3a3a;
+      color-scheme: light dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d0e10;
+        --fg: #ece8df;
+        --muted: #888884;
+        --accent: #9bbab8;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: "Iowan Old Style", "Charter", "Cambria",
+                   "Hoefler Text", Georgia, "Times New Roman", Times, serif;
+      font-size: 18px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 1.5rem;
+    }
+
+    main {
+      max-width: 36rem;
+      width: 100%;
+    }
+
+    h1.wordmark {
+      font-size: clamp(2.25rem, 5vw + 1rem, 3.5rem);
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin: 0 0 1.5rem 0;
+      color: var(--fg);
+    }
+
+    p.motto {
+      font-size: 1.25rem;
+      font-style: italic;
+      margin: 0 0 2.5rem 0;
+      color: var(--fg);
+    }
+
+    p.forthcoming {
+      font-size: 1rem;
+      color: var(--muted);
+      margin: 0 0 2.5rem 0;
+    }
+    p.forthcoming em {
+      color: var(--fg);
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    p.contact {
+      font-size: 0.9rem;
+      margin: 0;
+    }
+    p.contact a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+      padding-bottom: 1px;
+      transition: opacity 0.15s ease;
+    }
+    p.contact a:hover,
+    p.contact a:focus-visible {
+      opacity: 0.65;
+    }
+    p.contact a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+      border-bottom-color: transparent;
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 3rem 1.25rem; font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 class="wordmark">Vestigius</h1>
+    <p class="motto"><span lang="la">Vestigius vestigia legit.</span></p>
+    <p class="forthcoming">Forthcoming: <em>Lurch</em> &mdash; Android SMS, done right. Q1&nbsp;2027.</p>
+    <p class="contact"><a href="mailto:hello@vestigius.app">hello@vestigius.app</a></p>
+  </main>
+</body>
+</html>
